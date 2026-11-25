@@ -1,0 +1,10 @@
+{
+  "name": "model-router",
+  "version": "0.1.0",
+  "description": "Classifies each prompt, routes the turn to the cheapest adequate model and effort, and shows per-model token spend in a live pane.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Manoj Madhavan"
+  },
+  "license": "MIT"
+}
