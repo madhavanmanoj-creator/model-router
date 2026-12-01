@@ -24,6 +24,6 @@ claude plugin install model-router --marketplace madhavanmanoj-creator/model-rou
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `madhavanmanoj-creator/model-router`, then Add plugin.
 
-This is a private repository: it installs only for GitHub accounts that can read it, on a machine that already holds a git credential for github.com (an SSH key, or `gh auth login` followed by `gh auth setup-git`). The install never prompts for one.
+The repository is public, so no GitHub credential is needed to install.
 
 Requires Claude Code 2.1.330 or newer.
